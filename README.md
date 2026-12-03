@@ -68,7 +68,7 @@ Auto-generated locally when running `setup.py` or `ultron.py` (do **not** commit
 ### 1. Download or Clone the Repository
 
 ```
-git clone https://github.com/YOUR_USERNAME/ULTRON-AI-Assistant.git
+git clone https://github.com/ayanalirana84-wq/Ultron.git
 cd ULTRON-AI-Assistant
 ```
 
